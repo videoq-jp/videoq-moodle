@@ -1,7 +1,7 @@
 # Shared immutable lab/CI images. Dependabot updates this standard manifest.
 services:
   php:
-    image: moodlehq/moodle-php-apache:8.3@sha256:1db7b6ed013fcb5268095b5e28c410ba9117d38d9b6a324c100c48fcbe69745e
+    image: moodlehq/moodle-php-apache:8.3@sha256:514011c7f2cf58feb8f6bb8cbaabaaac74c52548b87e37202eadd167e5febc8f
   db:
     image: pgvector/pgvector:pg17@sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd
   proxy:
